@@ -1,6 +1,15 @@
 {
   "name": "Simucoin",
   "symbol": "SIMU",
-  "description": "Simucoin is a Token-2022 based coin with Transfer Hook limitations.",
-  "image": "https://raw.githubusercontent.com/ehsangh024-prog/Simu/refs/heads/main/6gUacqrztjCLcGXfjyBeBNwkKdzFiJCYL1YYW9y7Fj3A.png"
+  "description": "Simucoin – SPL Token-2022 with TransferHook.",
+  "image": "https://raw.githubusercontent.com/ehsangh024-prog/Simu/main/6gUacqrztjCLcGXfjyBeBNwkKdzFiJCYL1YYW9y7Fj3A.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/ehsangh024-prog/Simu/main/6gUacqrztjCLcGXfjyBeBNwkKdzFiJCYL1YYW9y7Fj3A.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
 }
